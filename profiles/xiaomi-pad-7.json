@@ -1,0 +1,14 @@
+{
+  "id": "xiaomi-pad-7-adreno-732",
+  "device": "Xiaomi Pad 7",
+  "soc": "Qualcomm Snapdragon 7+ Gen 3",
+  "gpu": "Adreno 732",
+  "platform": "Android",
+  "status": "UNTESTED_ON_DEVICE",
+  "default_driver": "OEM system driver",
+  "research_backends": ["Turnip (only if exact GPU, kernel and app loader compatibility is demonstrated)"],
+  "suggested_app_fps_caps": [30, 60, 90],
+  "policy": "Read-only metadata. No replacement, flashing or system settings changes.",
+  "source": "https://www.mi.com/global/product/xiaomi-pad-7/specs/",
+  "gpu_source": "https://benchmarks.ul.com/en/hardware/tablet/Xiaomi%2BPad%2B7%2Breview"
+}

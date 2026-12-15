@@ -1,0 +1,48 @@
+{
+  "backend": "swiftshader",
+  "hardware_gpu_verified": false,
+  "mesa_compiled": false,
+  "workload": "2x2 to 1x1 Vulkan linear blit, LOD 1 sampling and pixel verification; CPU wall time",
+  "manifest": "/usr/lib/chromium/vk_swiftshader_icd.json",
+  "manifest_sha256": "c9eef28b6b984fec220ef0abfecc40b502d46946706e47bfe97707027cb818bd",
+  "library": "/usr/lib/chromium/libvk_swiftshader.so",
+  "library_sha256": "f91e503370930e033672174b847940da23cbd751efa083b60a3d8c0a70baa97c",
+  "normalized_manifest": {
+    "file_format_version": "1.0.0",
+    "ICD": {
+      "library_path": "/usr/lib/chromium/libvk_swiftshader.so",
+      "api_version": "1.0.5"
+    }
+  },
+  "normalized_manifest_sha256": "46fbe716e778d711ea0fcbd91f7b27b3e992dba130425bf6f45c2e3fce850b9f",
+  "source_sha256": "705c93b6195c99269559da960f07902b4beb1021cd272339aa90bca6ce24a2b3",
+  "returncode": 0,
+  "stdout": "iteration=0 verified_pixels=4096 wall_ms=60.420991\niteration=1 verified_pixels=4096 wall_ms=0.227847\niteration=2 verified_pixels=4096 wall_ms=0.195798\niteration=3 verified_pixels=4096 wall_ms=0.187186\niteration=4 verified_pixels=4096 wall_ms=0.196922\niteration=5 verified_pixels=4096 wall_ms=0.119537\niteration=6 verified_pixels=4096 wall_ms=0.133088\niteration=7 verified_pixels=4096 wall_ms=0.151672\niteration=8 verified_pixels=4096 wall_ms=0.118612\niteration=9 verified_pixels=4096 wall_ms=0.157024\niteration=10 verified_pixels=4096 wall_ms=0.170106\niteration=11 verified_pixels=4096 wall_ms=0.170276\niteration=12 verified_pixels=4096 wall_ms=0.135667\niteration=13 verified_pixels=4096 wall_ms=0.173355\niteration=14 verified_pixels=4096 wall_ms=0.165395\nPASS offscreen Vulkan generated mip blit, 15/15; software ICD\n",
+  "stderr": "",
+  "shader_fixture_sha256": "b3d7dce6964e8d0b3c6503b1d0c7879f9bfcabd4ff3d984c3097dfec781d9d26",
+  "triangle_abi_sha256": "19539cd343549a5e32ff196619d118efbdc5b7f8aeefc90389ac44bf8d314c65",
+  "texture_fixture_sha256": "b2e21684b16ee148d9e1fe58b0d3970bda6e587732a069c7adb72c60aea715a2",
+  "texture_abi_sha256": "9ccf47ec1b3c1cbe4ef6ef7eb5ad947e8b913823db38a3af754e12241d0c74db",
+  "filter_fixture_sha256": "e8feebd638de86b957f06b95fa60862663677288fb70e1c1ef2e083d4d07c5fa",
+  "warmup": 3,
+  "samples_ms": [
+    0.187186,
+    0.196922,
+    0.119537,
+    0.133088,
+    0.151672,
+    0.118612,
+    0.157024,
+    0.170106,
+    0.170276,
+    0.135667,
+    0.173355,
+    0.165395
+  ],
+  "median_ms": 0.1612095,
+  "min_ms": 0.118612,
+  "max_ms": 0.196922,
+  "verified_iterations": 15,
+  "pixels_per_iteration": 4096,
+  "status": "PASS_EXPLICIT_SOFTWARE_ICD"
+}
