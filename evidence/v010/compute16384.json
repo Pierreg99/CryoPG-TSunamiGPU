@@ -1,0 +1,45 @@
+{
+  "backend": "swiftshader",
+  "hardware_gpu_verified": false,
+  "mesa_compiled": false,
+  "workload": "16384 uint32 values via compute dispatch; CPU wall time",
+  "manifest": "/usr/lib/chromium/vk_swiftshader_icd.json",
+  "manifest_sha256": "c9eef28b6b984fec220ef0abfecc40b502d46946706e47bfe97707027cb818bd",
+  "library": "/usr/lib/chromium/libvk_swiftshader.so",
+  "library_sha256": "f91e503370930e033672174b847940da23cbd751efa083b60a3d8c0a70baa97c",
+  "normalized_manifest": {
+    "file_format_version": "1.0.0",
+    "ICD": {
+      "library_path": "/usr/lib/chromium/libvk_swiftshader.so",
+      "api_version": "1.0.5"
+    }
+  },
+  "normalized_manifest_sha256": "46fbe716e778d711ea0fcbd91f7b27b3e992dba130425bf6f45c2e3fce850b9f",
+  "source_sha256": "080b4a45af00796f9f503d8247d9bf82bfdd272c43fefdac0f644722adfe4db2",
+  "returncode": 0,
+  "stdout": "cache_roundtrip_bytes=32\niteration=0 verified_values=16384 wall_ms=2.991411\niteration=1 verified_values=16384 wall_ms=2.027330\niteration=2 verified_values=16384 wall_ms=2.025968\niteration=3 verified_values=16384 wall_ms=2.044385\niteration=4 verified_values=16384 wall_ms=2.774116\niteration=5 verified_values=16384 wall_ms=1.872390\niteration=6 verified_values=16384 wall_ms=1.853130\niteration=7 verified_values=16384 wall_ms=1.913576\niteration=8 verified_values=16384 wall_ms=1.866240\niteration=9 verified_values=16384 wall_ms=1.898875\niteration=10 verified_values=16384 wall_ms=1.939620\niteration=11 verified_values=16384 wall_ms=2.505260\niteration=12 verified_values=16384 wall_ms=2.041559\niteration=13 verified_values=16384 wall_ms=2.026622\niteration=14 verified_values=16384 wall_ms=2.207443\nPASS compute/cache roundtrip, 15/15; software ICD\n",
+  "stderr": "",
+  "shader_fixture_sha256": "58be114f97aec90af0625c7db7bfd436770a0442d63164d85495f452cde2f2be",
+  "warmup": 3,
+  "samples_ms": [
+    2.044385,
+    2.774116,
+    1.87239,
+    1.85313,
+    1.913576,
+    1.86624,
+    1.898875,
+    1.93962,
+    2.50526,
+    2.041559,
+    2.026622,
+    2.207443
+  ],
+  "median_ms": 1.9831210000000001,
+  "min_ms": 1.85313,
+  "max_ms": 2.774116,
+  "verified_iterations": 15,
+  "values_per_iteration": 16384,
+  "cache_roundtrip_bytes": 32,
+  "status": "PASS_EXPLICIT_SOFTWARE_ICD"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "redmi-note-12-pro-5g-mali-g68-mc4",
+  "device": "Redmi Note 12 Pro 5G",
+  "soc": "MediaTek Dimensity 1080",
+  "gpu": "Mali-G68 MC4",
+  "platform": "Android",
+  "status": "UNTESTED_ON_DEVICE",
+  "default_driver": "OEM system driver",
+  "research_backends": ["Panfrost", "PanVK (only if exact GPU and kernel compatibility is demonstrated)"],
+  "suggested_app_fps_caps": [30, 60],
+  "policy": "Read-only metadata. No replacement, flashing or system settings changes. No Turnip on Mali.",
+  "source": "https://www.mi.com/uk/support/faq/details/KA-12816/"
+}
