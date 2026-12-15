@@ -1,0 +1,21 @@
+{
+  "id": "intel-arc-a380",
+  "device": "Intel Arc A380",
+  "gpu": "Arc A380",
+  "platform": "Windows/Linux",
+  "status": "UNTESTED_ON_DEVICE",
+  "default_driver": "Compatible official Intel driver",
+  "research_backends": [
+    "i915",
+    "xe",
+    "ANV",
+    "Iris"
+  ],
+  "suggested_app_fps_caps": [
+    30,
+    60,
+    90
+  ],
+  "policy": "App preference only; no driver installation",
+  "source": "https://docs.kernel.org/gpu/"
+}

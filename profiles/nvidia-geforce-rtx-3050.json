@@ -1,0 +1,19 @@
+{
+  "id": "nvidia-geforce-rtx-3050",
+  "device": "NVIDIA GeForce RTX 3050",
+  "gpu": "GeForce RTX 3050",
+  "platform": "Windows/Linux",
+  "status": "UNTESTED_ON_DEVICE",
+  "default_driver": "Compatible official NVIDIA driver",
+  "research_backends": [
+    "nouveau",
+    "NVK"
+  ],
+  "suggested_app_fps_caps": [
+    30,
+    60,
+    90
+  ],
+  "policy": "App preference only; no driver installation",
+  "source": "https://docs.mesa3d.org/drivers/nvk.html"
+}

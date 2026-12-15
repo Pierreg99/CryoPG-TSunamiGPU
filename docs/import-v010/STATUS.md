@@ -1,12 +1,6 @@
-# v0.10 migration checkpoint — PARTIAL
+# v0.10 migration — PARTIAL
 
-- Source commit: `0d7e8198ce9a059fcaea5e26c5ca083788159b58`.
-- Source tree: 241 tracked files. Ten original blobs transferred and SHA-1 matched, including two target profiles, the read-only device gate, documentation and three software Vulkan measurement records. The original README is archived at [README.original.md](README.original.md).
-- Remaining 231 source files and original Git history: NOT_TRANSFERRED. No remote native, Python, Java, APK or hardware test claimed.
-- Direct Git transport failed DNS resolution in the authoring environment. The GitHub connector can transfer explicit text/blob payloads, not the local bundle directly.
-- Local source bundle SHA-256: `a3daabd606d7c6fd10e259a13d821d3f523ddd476619c18154be458ddd0b3897`.
-- An uncommitted local roadmap edit was preserved separately and not published.
-- The target repository is public; review remaining source/history and evidence for secrets, personal identifiers and rights before transfer. Do not distribute proprietary driver binaries.
-- v0.11: not started here. No merge or deployment. The existing sequenced Wave 11 must reconcile this branch before further writes.
+Source checkpoint: 0d7e8198ce9a059fcaea5e26c5ca083788159b58 (241 tracked files).
+PR #1 merged at 6a5f1833beb8044f1e4826d66b84e4a640b88ef7. This second slice adds 43 source blobs, matched against local Git blob IDs before transfer; 53/241 original blobs represented (original README archived). 188 remaining. Includes the 39 profiles, 12 backend groups, core CLI, basic profile recovery and original core tests. Full native/Android source, CI matrix and historical Git objects are still pending. No remote tests claimed before CI receipts.
 
-The next gate is a full reviewed source import followed by baseline regression and exact-SHA CI. All historical documentation is evidence from the original project, not proof of tests at this remote commit.
+Direct Git transfer remains DNS-blocked. The public target must receive only reviewed source and evidence. No proprietary driver binaries, secrets, or private device identifiers. Do not execute legacy publishing scripts. No v0.11 acceptance, no hardware release, no merge authorization.
