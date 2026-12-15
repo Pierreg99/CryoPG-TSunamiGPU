@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.22)
+project(cryo_android C)
+set(CORE ${CMAKE_CURRENT_LIST_DIR}/../../../../../native)
+add_library(cryoprobe SHARED jni.c ${CORE}/probe.c)
+target_include_directories(cryoprobe PRIVATE ${CORE})
+target_link_libraries(cryoprobe PRIVATE vulkan)
+set_target_properties(cryoprobe PROPERTIES C_STANDARD 11 C_STANDARD_REQUIRED ON)

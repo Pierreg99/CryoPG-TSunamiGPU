@@ -1,0 +1,204 @@
+[
+  {
+    "vendor": "NVIDIA",
+    "families": [
+      "Pascal GTX 10",
+      "Turing GTX 16 / RTX 20",
+      "Ampere RTX 30",
+      "Ada RTX 40",
+      "Blackwell RTX 50",
+      "future RTX"
+    ],
+    "research_backends": [
+      "nouveau",
+      "NVK"
+    ],
+    "source": "https://docs.mesa3d.org/drivers/nvk.html",
+    "status": "RESEARCH_ONLY",
+    "gate": "Exact ASIC, kernel, firmware, OS and loader verification required"
+  },
+  {
+    "vendor": "AMD",
+    "families": [
+      "GCN",
+      "Vega",
+      "RDNA 1",
+      "RDNA 2",
+      "RDNA 3",
+      "RDNA 4",
+      "Ryzen APU",
+      "Radeon PRO"
+    ],
+    "research_backends": [
+      "amdgpu",
+      "RADV",
+      "RadeonSI"
+    ],
+    "source": "https://docs.mesa3d.org/drivers/radv.html",
+    "status": "RESEARCH_ONLY",
+    "gate": "Exact ASIC, kernel, firmware, OS and loader verification required"
+  },
+  {
+    "vendor": "Intel",
+    "families": [
+      "HD",
+      "UHD",
+      "Iris",
+      "Iris Xe",
+      "Arc Alchemist",
+      "Arc Battlemage",
+      "integrated Core Ultra"
+    ],
+    "research_backends": [
+      "i915",
+      "xe",
+      "ANV",
+      "Iris"
+    ],
+    "source": "https://docs.kernel.org/gpu/",
+    "status": "RESEARCH_ONLY",
+    "gate": "Exact ASIC, kernel, firmware, OS and loader verification required"
+  },
+  {
+    "vendor": "Qualcomm",
+    "families": [
+      "Adreno 2xx",
+      "Adreno 3xx",
+      "Adreno 4xx",
+      "Adreno 5xx",
+      "Adreno 6xx",
+      "Adreno 7xx",
+      "Adreno 8xx",
+      "Snapdragon X"
+    ],
+    "research_backends": [
+      "Freedreno",
+      "Turnip",
+      "msm"
+    ],
+    "source": "https://docs.mesa3d.org/drivers/freedreno.html",
+    "status": "RESEARCH_ONLY",
+    "gate": "Exact ASIC, kernel, firmware, OS and loader verification required"
+  },
+  {
+    "vendor": "MediaTek",
+    "families": [
+      "Dimensity",
+      "Helio",
+      "Kompanio"
+    ],
+    "research_backends": [
+      "OEM",
+      "Panfrost",
+      "PanVK (Mali only)"
+    ],
+    "source": "https://docs.mesa3d.org/drivers/panfrost.html",
+    "status": "RESEARCH_ONLY",
+    "gate": "Exact ASIC, kernel, firmware, OS and loader verification required"
+  },
+  {
+    "vendor": "Arm",
+    "families": [
+      "Mali Utgard",
+      "Mali Midgard",
+      "Mali Bifrost",
+      "Mali Valhall",
+      "Immortalis"
+    ],
+    "research_backends": [
+      "Lima",
+      "Panfrost",
+      "PanVK"
+    ],
+    "source": "https://docs.mesa3d.org/drivers/panfrost.html",
+    "status": "RESEARCH_ONLY",
+    "gate": "Exact ASIC, kernel, firmware, OS and loader verification required"
+  },
+  {
+    "vendor": "Samsung",
+    "families": [
+      "Exynos Mali",
+      "Exynos Xclipse"
+    ],
+    "research_backends": [
+      "OEM",
+      "Panfrost (Mali only)"
+    ],
+    "source": "https://docs.mesa3d.org/systems.html",
+    "status": "RESEARCH_ONLY",
+    "gate": "Exact ASIC, kernel, firmware, OS and loader verification required"
+  },
+  {
+    "vendor": "Apple",
+    "families": [
+      "A-series",
+      "M-series"
+    ],
+    "research_backends": [
+      "Metal OEM",
+      "Asahi",
+      "Honeykrisp (supported Apple Silicon only)"
+    ],
+    "source": "https://docs.mesa3d.org/drivers/asahi.html",
+    "status": "RESEARCH_ONLY",
+    "gate": "Exact ASIC, kernel, firmware, OS and loader verification required"
+  },
+  {
+    "vendor": "Broadcom",
+    "families": [
+      "VideoCore IV",
+      "VideoCore VI",
+      "VideoCore VII"
+    ],
+    "research_backends": [
+      "VC4",
+      "V3D",
+      "V3DV"
+    ],
+    "source": "https://docs.mesa3d.org/drivers/v3d.html",
+    "status": "RESEARCH_ONLY",
+    "gate": "Exact ASIC, kernel, firmware, OS and loader verification required"
+  },
+  {
+    "vendor": "Imagination",
+    "families": [
+      "PowerVR"
+    ],
+    "research_backends": [
+      "OEM",
+      "PowerVR Mesa (supported cores only)"
+    ],
+    "source": "https://docs.mesa3d.org/systems.html",
+    "status": "RESEARCH_ONLY",
+    "gate": "Exact ASIC, kernel, firmware, OS and loader verification required"
+  },
+  {
+    "vendor": "Vivante",
+    "families": [
+      "GC series"
+    ],
+    "research_backends": [
+      "etnaviv"
+    ],
+    "source": "https://docs.mesa3d.org/systems.html",
+    "status": "RESEARCH_ONLY",
+    "gate": "Exact ASIC, kernel, firmware, OS and loader verification required"
+  },
+  {
+    "vendor": "Embedded SoC",
+    "families": [
+      "Rockchip",
+      "Allwinner",
+      "NXP",
+      "NVIDIA Tegra",
+      "Amlogic",
+      "Unisoc"
+    ],
+    "research_backends": [
+      "board-specific OEM or Mesa"
+    ],
+    "source": "https://docs.mesa3d.org/systems.html",
+    "status": "RESEARCH_ONLY",
+    "gate": "Exact ASIC, kernel, firmware, OS and loader verification required"
+  }
+]

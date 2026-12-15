@@ -1,0 +1,20 @@
+{
+  "id": "amd-radeon-rx-580",
+  "device": "AMD Radeon RX 580",
+  "gpu": "Radeon RX 580",
+  "platform": "Windows/Linux",
+  "status": "UNTESTED_ON_DEVICE",
+  "default_driver": "Compatible official AMD driver",
+  "research_backends": [
+    "amdgpu",
+    "RADV",
+    "RadeonSI"
+  ],
+  "suggested_app_fps_caps": [
+    30,
+    60,
+    90
+  ],
+  "policy": "App preference only; no driver installation",
+  "source": "https://docs.mesa3d.org/drivers/radv.html"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "nvidia-geforce-gtx-1650",
+  "device": "NVIDIA GeForce GTX 1650",
+  "gpu": "GeForce GTX 1650",
+  "platform": "Windows/Linux",
+  "status": "UNTESTED_ON_DEVICE",
+  "default_driver": "Compatible official NVIDIA driver",
+  "research_backends": [
+    "nouveau",
+    "NVK"
+  ],
+  "suggested_app_fps_caps": [
+    30,
+    60,
+    90
+  ],
+  "policy": "App preference only; no driver installation",
+  "source": "https://docs.mesa3d.org/drivers/nvk.html"
+}

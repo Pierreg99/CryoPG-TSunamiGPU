@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+.cryo-state/
+android/.gradle/
+android/local.properties
+android/app/.cxx/
+build-loader/
+.cryo-vault/
+android/app/build/

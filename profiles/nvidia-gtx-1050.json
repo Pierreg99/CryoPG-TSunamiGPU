@@ -1,0 +1,12 @@
+{
+  "id": "nvidia-geforce-gtx-1050",
+  "device": "NVIDIA GeForce GTX 1050",
+  "gpu": "GeForce GTX 1050",
+  "platform": "Windows/Linux",
+  "status": "UNTESTED_ON_DEVICE",
+  "default_driver": "Compatible official NVIDIA driver branch",
+  "research_backends": ["Nouveau", "NVK (Linux; verify exact support)"],
+  "suggested_app_fps_caps": [30, 60],
+  "policy": "Read-only metadata. No replacement, flashing or system settings changes.",
+  "source": "https://docs.mesa3d.org/drivers/nvk.html"
+}
